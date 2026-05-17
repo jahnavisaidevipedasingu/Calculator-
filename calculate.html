@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+  <style>
+  .elements{
+    
+    height:90px;
+    background:black;
+    color:white;
+    display:flex;
+    border-radius:25%;
+    justify-content:center;
+    flex-direction:rows;
+    font-size:50px;
+    width:23%;
+    margin:0px;
+    
+  }
+  #box{
+    border:solid 2px black;
+   padding-top:80px;
+    box-shadow:2px 2px 5px 5px black;
+    border-radius:5%;
+    height:590px;
+    display:flex;
+    align-items:center;
+    flex-direction:rows;
+    justify-content:center;
+    flex-wrap:wrap;
+    row-gap:2px;
+    column-gap:2px;
+    padding-bottom:50px;
+    margin:5px;
+    background:#d3d3d3;
+    
+    
+  }
+  button:active{
+    background:#FFDAB9;
+  }
+  #display{
+    display:flex;
+  width:100%;
+  text-align:right;
+    border-radius:5%;
+    padding-left:100px;
+   border:solid 2px black;
+    font-size:50px;
+    margin:5px;
+    background:white;
+    box-shadow:2px 2px 3px 2px black;
+}
+  #backspace{
+    padding-top:7px;
+    color:red;
+  }
+  
+  
+  </style>
+</head>
+
+
+<body>
+  
+    
+    
+  
+  
+  <div id ="box">
+    
+     <div id="display">
+     <p id="total"><b></b></p>
+       
+    </div>
+   <button class="elements"id="backspace" onclick="operand('X')"><b>X</b></button>
+   
+    
+  </div>
+  <script src="calculate.js"></script>
+</body>
+</html>
